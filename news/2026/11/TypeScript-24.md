@@ -1,6 +1,6 @@
 # Report for 2026-11-24 (Tuesday, November 24th, 2026)
 
-14 different users commented on 41 different issues.
+14 different users commented on 43 different issues.
 
 ## Recommended Actions
 
@@ -9,7 +9,7 @@
 
 ## Activity Summary
 
-### [Issue microsoft/TypeScript#63227](https://github.com/microsoft/TypeScript/issues/63227) (Open, `Not a Defect`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#63227](https://github.com/microsoft/TypeScript/issues/63227) (Closed, `Not a Defect`, **ahejlsberg**)
 
 **Inference from result of generic function no longer produces a union**
 
@@ -24,7 +24,7 @@
 
 **Fix non\-null discriminant narrowing consistency**
 
-*Fix discriminant equality narrowing so small and large nullable unions consistently preserve null, undefined, and void constituents.*
+*Ensure discriminant equality narrowing consistently preserves null, undefined, and void constituents across small and large unions.*
 
  * [1 month ago](https://github.com/microsoft/TypeScript/pull/64257#issuecomment-6458080251) **z0rimo** asked @RyanCavanaugh to review the revised implementation and confirm whether the approach was acceptable
  * [yesterday](https://github.com/microsoft/TypeScript/pull/64257#issuecomment-7109435783) **jakebailey** recommended force-pushing a cleaner commit history with separate test/baseline and fix commits
@@ -125,7 +125,7 @@
  * (1 month ago) **RyanCavanaugh** added label `Needs Investigation`, and assigned to **ahejlsberg**
  * (today) **ahejlsberg** closed the issue
 
-### [PR microsoft/TypeScript#64936](https://github.com/microsoft/TypeScript/pull/64936) (Open, `Domain: Performance`, `For Backlog Bug`)
+### [PR microsoft/TypeScript#64936](https://github.com/microsoft/TypeScript/pull/64936) (Closed, `Domain: Performance`, `For Backlog Bug`)
 
 **Avoid rebuilding later LSP project references**
 
@@ -253,7 +253,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65648#issuecomment-7137665106) **jakebailey** said "I wouldn't agree, given most code I read is not anywhere with inlay hints (and then I don't enable them anyway)"
  * (today) **andrewbranch** closed the issue
 
-### [Issue microsoft/TypeScript#65654](https://github.com/microsoft/TypeScript/issues/65654) (Open, `Bug`, **RyanCavanaugh**, **Copilot**)
+### [Issue microsoft/TypeScript#65654](https://github.com/microsoft/TypeScript/issues/65654) (Closed, `Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Checking a generic indexed access against a large union of literal aliases takes 16 s on 7\.0\.2 \(5\.9 s on 5\.9\.3\)**
 
@@ -284,7 +284,7 @@
  * (today) **RyanCavanaugh** added label `Possible Improvement`, and set milestone to `Backlog`
  * [later](https://github.com/microsoft/TypeScript/issues/65657#issuecomment-7167049728) **magurotuna** said "Thanks! I submitted #65667 with 25 more test cases that we added to tsrs."
 
-### [PR microsoft/TypeScript#65658](https://github.com/microsoft/TypeScript/pull/65658) (Open, `Author: Team`, `For Uncommitted Bug`, **weswigham**)
+### [PR microsoft/TypeScript#65658](https://github.com/microsoft/TypeScript/pull/65658) (Closed, `Author: Team`, `For Uncommitted Bug`, **weswigham**)
 
 **Enum\.A & "a" should be Enum\.A and not never**
 
@@ -341,7 +341,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65661#issuecomment-7148118521) **RyanCavanaugh** dismissed the request to investigate super-linear scaling using synthetic cases with 8,000 errors
  * (today) **RyanCavanaugh** closed the issue
 
-### [Issue microsoft/TypeScript#65662](https://github.com/microsoft/TypeScript/issues/65662) (Open, `Not a Defect`)
+### [Issue microsoft/TypeScript#65662](https://github.com/microsoft/TypeScript/issues/65662) (Closed, `Not a Defect`)
 
 **Regression in 7\.1 nightly: recursive types cause TS5115 error \(infinitely circular types\)**
 
@@ -361,7 +361,7 @@
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **jakebailey**
  * (today) **jakebailey** closed the issue
 
-### [PR microsoft/TypeScript#65664](https://github.com/microsoft/TypeScript/pull/65664) (Open, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
+### [PR microsoft/TypeScript#65664](https://github.com/microsoft/TypeScript/pull/65664) (Closed, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Cache the constraint of generic indexed access types**
 

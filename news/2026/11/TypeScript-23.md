@@ -1,27 +1,15 @@
 # Report for 2026-11-23 (Monday, November 23rd, 2026)
 
-18 different users commented on 49 different issues.
+17 different users commented on 51 different issues.
 
 ## Recommended Actions
 
  * Response Recommended
-    * @scenerecap provided reproduction steps and evidence for the reported TypeScript narrowing issue in [microsoft/TypeScript#26914](https://github.com/microsoft/TypeScript/issues/26914#issuecomment-7110223255)
     * @sanbei101 asked about the release readiness and timeline in [microsoft/TypeScript#63703](https://github.com/microsoft/TypeScript/issues/63703#issuecomment-7131617043)
     * @mrginglymus provided a similar reproduction and additional context about the affected dependency setup in [microsoft/TypeScript#65601](https://github.com/microsoft/TypeScript/issues/65601#issuecomment-7114336876)
     * @MartinFerret asked whether updating `@opentelemetry/api` to declare `stack?: string | undefined` would be acceptable in [microsoft/TypeScript#65636](https://github.com/microsoft/TypeScript/pull/65636#issuecomment-7110746429)
 
 ## Activity Summary
-
-### [Issue microsoft/TypeScript#26914](https://github.com/microsoft/TypeScript/issues/26914) (Open, `Bug`, `Domain: check: Control Flow`)
-
-**Control flow analysis should "work" in unreachable code**
-
-*TypeScript should perform control-flow narrowing in unreachable code instead of reporting impossible errors after an unconditional return.*
-
- * [1.8 years ago](https://github.com/microsoft/TypeScript/issues/26914#issuecomment-2613114032) **RyanCavanaugh** explained why unreachable code should still be analyzed and recommended using an unrecognized control-flow construct for debugging
- * **RyanCavanaugh** added label `Domain: Control Flow`
- * [yesterday](https://github.com/microsoft/TypeScript/issues/26914#issuecomment-7080495698) **Plecra** outlined a proposition-based control-flow and reachability analysis model for TypeScript type checking, including how unreachable code could be represented
- * [today](https://github.com/microsoft/TypeScript/issues/26914#issuecomment-7110223255) **scenerecap** reported reproducing a TypeScript narrowing issue in an unreachable block after an early return, including a Playground example and recording link
 
 ### [Issue microsoft/TypeScript#63427](https://github.com/microsoft/TypeScript/issues/63427) (Open, `Bug`, `Domain: lib.d.ts`)
 
@@ -36,7 +24,7 @@
 
 **TypeScript 7\.1 Iteration Plan**
 
-*The TypeScript 7.1 iteration plan outlines release milestones and planned compiler, editor, library, API, and performance improvements.*
+*Outlines the TypeScript 7.1 release schedule and planned compiler, language, editor, library, and performance improvements.*
 
  * [6 days ago](https://github.com/microsoft/TypeScript/issues/63703#issuecomment-6949297487) **sosoba** asked whether the 7.1 RC and stable release plan would be updated
  * [3 days ago](https://github.com/microsoft/TypeScript/issues/63703#issuecomment-7047585063) **heXaCo0l** said "@DanielRosenwasser any update on the plan ? "
@@ -58,7 +46,7 @@
 
 **Fix non\-null discriminant narrowing consistency**
 
-*Fix discriminant equality narrowing so small and large nullable unions consistently preserve null, undefined, and void constituents.*
+*Ensure discriminant equality narrowing consistently preserves null, undefined, and void constituents across small and large unions.*
 
  * [10 weeks ago](https://github.com/microsoft/TypeScript/pull/64257#issuecomment-5662956364) **z0rimo** explained that the fix for #62511 also addressed the evaluation-order soundness issue in #64260, reworked mutation analysis around invocation sites, and added tests for union-size inconsistencies and stale facts
  * [8 weeks ago](https://github.com/microsoft/TypeScript/pull/64257#issuecomment-5883585069) **z0rimo** mentioned reworking the fix to use general narrowing for nullable unions in equality and switch cases, and requested another review
@@ -213,7 +201,7 @@
  * (4 days ago) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`
  * (today) **jakebailey** closed the issue
 
-### [Issue microsoft/TypeScript#65601](https://github.com/microsoft/TypeScript/issues/65601) (Open)
+### [Issue microsoft/TypeScript#65601](https://github.com/microsoft/TypeScript/issues/65601) (Open, `Bug`)
 
 **7\.1: same package is installed twice in two connected project, TS sees only one \(get TS2883\)**
 
@@ -317,7 +305,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65636#issuecomment-7110879294) **typescript-automation[bot]** reported that the `run dt` job started and completed successfully, linking to its build and results
  * [today](https://github.com/microsoft/TypeScript/pull/65636#issuecomment-7111536670) **typescript-automation[bot]** reported that the DT test results were ready and unchanged, and linked the build log
 
-### [PR microsoft/TypeScript#65639](https://github.com/microsoft/TypeScript/pull/65639) (Open, `Domain: Performance`, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65639](https://github.com/microsoft/TypeScript/pull/65639) (Open, `Domain: Performance`, `Author: Team`, `For Backlog Bug`, **jakebailey**)
 
 **Skip unrelated literal\-keyed constituents when narrowing**
 
@@ -334,7 +322,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65639#issuecomment-7110492448) **typescript-automation[bot]** reported that testing the top 400 repositories with tsc showed no differences between the baseline and PR, with everything looking good
  * **jakebailey** added label `Domain: Performance`
 
-### [Issue microsoft/TypeScript#65640](https://github.com/microsoft/TypeScript/issues/65640) (Open)
+### [Issue microsoft/TypeScript#65640](https://github.com/microsoft/TypeScript/issues/65640) (Open, `Bug`, `Domain: JS Emit`)
 
 **Downlevel \`super\` in static initializers loses \`this\` or emits an invalid assignment when the reference is parenthesized or has \`\!\`, \`as\` or \`satisfies\`**
 
@@ -342,7 +330,7 @@
 
  * created by **ktfth**
 
-### [Issue microsoft/TypeScript#65641](https://github.com/microsoft/TypeScript/issues/65641) (Open)
+### [Issue microsoft/TypeScript#65641](https://github.com/microsoft/TypeScript/issues/65641) (Open, `Bug`, `Domain: JS Emit`)
 
 **Downlevel async methods lose \`this\` for \`super\.m\` tagged templates and for wrapped \`super\.m\(\)\` calls, and turn wrapped \`super\.x = v\` into a getter\-only write**
 
@@ -350,7 +338,7 @@
 
  * created by **ktfth**
 
-### [Issue microsoft/TypeScript#65642](https://github.com/microsoft/TypeScript/issues/65642) (Open)
+### [Issue microsoft/TypeScript#65642](https://github.com/microsoft/TypeScript/issues/65642) (Open, `Bug`, `Domain: JS Emit`)
 
 **Downlevel \`\#private\` destructuring targets and \`\+\+\`/\`\-\-\` operands emit invalid JS when wrapped in parentheses, \`\!\`, \`as\` or \`satisfies\`**
 
@@ -358,7 +346,7 @@
 
  * created by **ktfth**
 
-### [Issue microsoft/TypeScript#65643](https://github.com/microsoft/TypeScript/issues/65643) (Open)
+### [Issue microsoft/TypeScript#65643](https://github.com/microsoft/TypeScript/issues/65643) (Open, `Bug`, `Domain: JS Emit`)
 
 **Downlevel class fields break \`\.name\`: anonymous classes with \`\#private\` members are named after the temp \(\`\_a\`\), and functions in field initializers get \`""\` or \`"value"\`**
 
@@ -366,7 +354,7 @@
 
  * created by **ktfth**
 
-### [Issue microsoft/TypeScript#65644](https://github.com/microsoft/TypeScript/issues/65644) (Open)
+### [Issue microsoft/TypeScript#65644](https://github.com/microsoft/TypeScript/issues/65644) (Open, `Bug`, `Domain: Parser`)
 
 **Missing diagnostic for element access after an instantiation expression across a line break**
 
@@ -374,7 +362,7 @@
 
  * created by **magic-akari**
 
-### [PR microsoft/TypeScript#65645](https://github.com/microsoft/TypeScript/pull/65645) (Open, `For Uncommitted Bug`)
+### [PR microsoft/TypeScript#65645](https://github.com/microsoft/TypeScript/pull/65645) (Open, `For Backlog Bug`)
 
 **Report element access after an instantiation expression**
 
@@ -429,7 +417,7 @@
  * **typescript-automation[bot]** added label `For Backlog Bug`
  * [today](https://github.com/microsoft/TypeScript/pull/65650#issuecomment-7120886375) **emerardd** said "@microsoft-github-policy-service agree"
 
-### [Issue microsoft/TypeScript#65651](https://github.com/microsoft/TypeScript/issues/65651) (Open)
+### [Issue microsoft/TypeScript#65651](https://github.com/microsoft/TypeScript/issues/65651) (Open, `Bug`, `Domain: Content Mappers`)
 
 **tsc panics when a content mapper reports an option diagnostic for a \`contentMappers\` entry inherited through \`extends\`**
 
@@ -437,17 +425,17 @@
 
  * created by **benpsnyder**
 
-### [PR microsoft/TypeScript#65652](https://github.com/microsoft/TypeScript/pull/65652) (Open, `For Uncommitted Bug`)
+### [PR microsoft/TypeScript#65652](https://github.com/microsoft/TypeScript/pull/65652) (Open, `For Backlog Bug`)
 
 **Fix crash locating a content mapper option diagnostic inherited through extends**
 
-*Fix crashes when locating content mapper option diagnostics inherited through extends by tracking and using the declaring configuration file.*
+*Prevent crashes when locating content mapper option diagnostics inherited through extends by reporting them without a source location.*
 
  * created by **benpsnyder**
  * **typescript-automation[bot]** added label `For Uncommitted Bug`
  * [today](https://github.com/microsoft/TypeScript/pull/65652#issuecomment-7122130993) **benpsnyder** said "@microsoft-github-policy-service agree"
 
-### [Issue microsoft/TypeScript#65653](https://github.com/microsoft/TypeScript/issues/65653) (Open)
+### [Issue microsoft/TypeScript#65653](https://github.com/microsoft/TypeScript/issues/65653) (Open, `Needs Investigation`, **andrewbranch**, **RyanCavanaugh**, **Copilot**)
 
 **API build orchestrator cannot start a content mapper**
 
@@ -455,7 +443,7 @@
 
  * created by **baseballyama**
 
-### [Issue microsoft/TypeScript#65654](https://github.com/microsoft/TypeScript/issues/65654) (Open, `Bug`, **RyanCavanaugh**, **Copilot**)
+### [Issue microsoft/TypeScript#65654](https://github.com/microsoft/TypeScript/issues/65654) (Closed, `Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Checking a generic indexed access against a large union of literal aliases takes 16 s on 7\.0\.2 \(5\.9 s on 5\.9\.3\)**
 
@@ -463,7 +451,7 @@
 
  * created by **AlexandreDemartin**
 
-### [Issue microsoft/TypeScript#65655](https://github.com/microsoft/TypeScript/issues/65655) (Open)
+### [Issue microsoft/TypeScript#65655](https://github.com/microsoft/TypeScript/issues/65655) (Open, `Bug`, `Domain: JS Emit`)
 
 **Regression from 6\.0: downlevel async methods throw for \`for \(super\.x of \.\.\.\)\` and \`for \(super\.x in \.\.\.\)\` because \`\_super\` only gets a getter**
 
