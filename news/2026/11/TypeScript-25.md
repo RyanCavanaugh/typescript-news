@@ -1,6 +1,6 @@
 # Report for 2026-11-25 (Wednesday, November 25th, 2026)
 
-21 different users commented on 78 different issues.
+21 different users commented on 80 different issues.
 
 ## Recommended Actions
 
@@ -28,7 +28,7 @@
  * **RyanCavanaugh** added label `Cursed?`
  * [today](https://github.com/microsoft/TypeScript/issues/26914#issuecomment-7170655935) **RyanCavanaugh** explained that `where false` does not establish the type of `x`, challenged the proposed reasoning around unreachable code and `HasFoo`, and clarified that the unresolved case involves a preceding `typeof` check and preserving narrowing after an unconditional return
 
-### [Issue microsoft/TypeScript#42734](https://github.com/microsoft/TypeScript/issues/42734) (Open, `Bug`, `Rescheduled`, `Domain: classes`, **armanio123**)
+### [Issue microsoft/TypeScript#42734](https://github.com/microsoft/TypeScript/issues/42734) (Open, `Bug`, `Rescheduled`, `Domain: classes`, **RyanCavanaugh**, **Copilot**)
 
 **TS18030: An optional chain cannot contain private identifiers**
 
@@ -74,7 +74,7 @@
  * [13 weeks ago](https://github.com/microsoft/TypeScript/pull/63905#issuecomment-5357799223) **Andarist** confirmed that type-fest could be changed and said they would open a follow-up PR shortly
  * (later) **ahejlsberg** closed the issue
 
-### [Issue microsoft/TypeScript#64533](https://github.com/microsoft/TypeScript/issues/64533) (Open, `API Request`, **andrewbranch**)
+### [Issue microsoft/TypeScript#64533](https://github.com/microsoft/TypeScript/issues/64533) (Closed, `API Request`, **andrewbranch**)
 
 **\[API\] Expose some type checker features  that were available in TS6**
 
@@ -96,7 +96,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/64729#issuecomment-7176338378) **typescript-automation[bot]** reported that the performance test job started and linked to its build results
  * [today](https://github.com/microsoft/TypeScript/pull/64729#issuecomment-7177169560) **typescript-automation[bot]** provided the requested performance run results comparing the baseline and PR
 
-### [Issue microsoft/TypeScript#64758](https://github.com/microsoft/TypeScript/issues/64758) (Open, `Bug`)
+### [Issue microsoft/TypeScript#64758](https://github.com/microsoft/TypeScript/issues/64758) (Closed, `Bug`)
 
 **TS7 LSP: documentHighlight returns nothing when the file path contains '@'**
 
@@ -168,7 +168,7 @@
  * [1 week ago](https://github.com/microsoft/TypeScript/issues/65494#issuecomment-6868347832) **typescript-automation[bot]** reported that the TypeScript server closed prematurely while processing vercel/ai and provided replay artifacts and reproduction steps
  * (today) **RyanCavanaugh** added label `Needs Investigation`, and set milestone to `Backlog`
 
-### [Issue microsoft/TypeScript#65568](https://github.com/microsoft/TypeScript/issues/65568) (Open, `Bug`, `Domain: Performance`)
+### [Issue microsoft/TypeScript#65568](https://github.com/microsoft/TypeScript/issues/65568) (Closed, `Bug`, `Domain: Performance`)
 
 **7\.0 regression: \-\-generateTrace runs out of memory on type\-fest's merge\-deep\.d\.ts \(6 GB\+, 5\.9 needs 442 MB\)**
 
@@ -266,7 +266,7 @@
  * **typescript-automation[bot]** added label `For Uncommitted Bug`
  * (today) **typescript-automation[bot]** added label `For Backlog Bug`, and removed label `For Uncommitted Bug`
 
-### [Issue microsoft/TypeScript#65625](https://github.com/microsoft/TypeScript/issues/65625) (Open, `Needs Investigation`, **andrewbranch**)
+### [Issue microsoft/TypeScript#65625](https://github.com/microsoft/TypeScript/issues/65625) (Closed, `Needs Investigation`, **andrewbranch**)
 
 **\[7\.1\] export ScriptTarget enum from typescript/sync and  typescript/async**
 
@@ -287,7 +287,7 @@
  * [3 days ago](https://github.com/microsoft/TypeScript/issues/65627#issuecomment-7085224726) **ktfth** acknowledged that the issue was a duplicate and thanked the commenter for pointing it out
  * (today) **RyanCavanaugh** added labels `Bug`, `Domain: Declaration Emit`, and set milestone to `Backlog`
 
-### [Issue microsoft/TypeScript#65628](https://github.com/microsoft/TypeScript/issues/65628) (Open, `Bug`, `Domain: Declaration Emit`)
+### [Issue microsoft/TypeScript#65628](https://github.com/microsoft/TypeScript/issues/65628) (Closed, `Bug`, `Domain: Declaration Emit`)
 
 **Declaration emit drops nested destructured \`require\` bindings in JS \(\`const { b: { c } } = require\("\./m"\)\`\)**
 
@@ -467,7 +467,7 @@
  * created by **magurotuna**
  * (today) **RyanCavanaugh** added labels `Bug`, `Domain: tsc -b`, and set milestone to `Backlog`
 
-### [PR microsoft/TypeScript#65669](https://github.com/microsoft/TypeScript/pull/65669) (Open, `Author: Team`, `For Uncommitted Bug`, **weswigham**)
+### [PR microsoft/TypeScript#65669](https://github.com/microsoft/TypeScript/pull/65669) (Closed, `Author: Team`, `For Uncommitted Bug`, **weswigham**)
 
 **Parse readonly\.Something and keyof\.Other**
 
@@ -502,7 +502,7 @@
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **RyanCavanaugh**
  * (today) **RyanCavanaugh** closed the issue
 
-### [PR microsoft/TypeScript#65672](https://github.com/microsoft/TypeScript/pull/65672) (Open, `For Uncommitted Bug`)
+### [PR microsoft/TypeScript#65672](https://github.com/microsoft/TypeScript/pull/65672) (Open, `For Backlog Bug`)
 
 **fix\(parser\): reject \`await using\` declarations split across lines**
 
@@ -512,7 +512,7 @@
  * **typescript-automation[bot]** added label `For Uncommitted Bug`
  * [today](https://github.com/microsoft/TypeScript/pull/65672#issuecomment-7173496056) **typescript-automation[bot]** said "This PR doesn't have any linked issues. Please open an issue that references this PR. From there we can discuss and prioritise."
 
-### [Issue microsoft/TypeScript#65673](https://github.com/microsoft/TypeScript/issues/65673) (Open)
+### [Issue microsoft/TypeScript#65673](https://github.com/microsoft/TypeScript/issues/65673) (Open, `Bug`)
 
 **Parser incorrectly accepts a line break between await and using in await using declarations**
 
@@ -541,7 +541,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65675#issuecomment-7179819711) **MartinJohns** said "It didn't change. 5.9.3 fails as well."
  * (today) **pyottamus** closed the issue
 
-### [PR microsoft/TypeScript#65676](https://github.com/microsoft/TypeScript/pull/65676) (Open, `Author: Team`, `For Uncommitted Bug`, **andrewbranch**)
+### [PR microsoft/TypeScript#65676](https://github.com/microsoft/TypeScript/pull/65676) (Closed, `Author: Team`, `For Uncommitted Bug`, **andrewbranch**)
 
 **Check public API for export completeness, fix missing exports**
 
@@ -587,7 +587,7 @@
  * **typescript-automation[bot]** added label `For Backlog Bug`
  * [today](https://github.com/microsoft/TypeScript/pull/65680#issuecomment-7176967326) **Anuj-er** said "@microsoft-github-policy-service agree"
 
-### [PR microsoft/TypeScript#65681](https://github.com/microsoft/TypeScript/pull/65681) (Open, `For Backlog Bug`)
+### [PR microsoft/TypeScript#65681](https://github.com/microsoft/TypeScript/pull/65681) (Closed, `For Backlog Bug`)
 
 **Match document highlights by file path**
 
@@ -621,7 +621,7 @@
 
  * created by **andreww2012**
 
-### [PR microsoft/TypeScript#65685](https://github.com/microsoft/TypeScript/pull/65685) (Open, `For Backlog Bug`)
+### [PR microsoft/TypeScript#65685](https://github.com/microsoft/TypeScript/pull/65685) (Closed, `For Backlog Bug`)
 
 **Limit \-\-generateTrace display text to anonymous and literal types**
 
@@ -717,7 +717,7 @@
 
  * created by **ktfth**
 
-### [Issue microsoft/TypeScript#65696](https://github.com/microsoft/TypeScript/issues/65696) (Open)
+### [Issue microsoft/TypeScript#65696](https://github.com/microsoft/TypeScript/issues/65696) (Open, `Suggestion`)
 
 **Feature Request: Scopes in source maps**
 

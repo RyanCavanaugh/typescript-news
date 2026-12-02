@@ -25,7 +25,7 @@
 
 **checkJs: x\.js should use x\.d\.ts for type inference**
 
-*Enable checkJs to use same-name declaration files for inferring types in JavaScript files.*
+*Enable checkJs to use same-named declaration files for inferring JavaScript types and validating implementations.*
 
  * created by **Conaclos**
  * (5.3 years ago) **RyanCavanaugh** added labels `Awaiting More Feedback`, `Suggestion`
@@ -181,7 +181,7 @@
  * [later](https://github.com/microsoft/TypeScript/issues/65698#issuecomment-7282995392) **RyanCavanaugh** said "This doesn't meet the bar to issue a patch release for a prior version."
  * (later) **RyanCavanaugh** closed the issue
 
-### [Issue microsoft/TypeScript#65703](https://github.com/microsoft/TypeScript/issues/65703) (Open, `Bug`, **ahejlsberg**, **Copilot**)
+### [Issue microsoft/TypeScript#65703](https://github.com/microsoft/TypeScript/issues/65703) (Closed, `Bug`, **ahejlsberg**, **Copilot**)
 
 **TS 7 folds \`\(2 \*\* 63\) \*\* 3\` in an enum to a negative value**
 
@@ -204,7 +204,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65722#issuecomment-7255072751) **MartinJohns** quoted the pull request template's guidance against submitting typo-only changes unless they materially improve understanding
  * (later) **RyanCavanaugh** closed the issue
 
-### [Issue microsoft/TypeScript#65726](https://github.com/microsoft/TypeScript/issues/65726) (Open, `Working as Intended`)
+### [Issue microsoft/TypeScript#65726](https://github.com/microsoft/TypeScript/issues/65726) (Closed, `Working as Intended`)
 
 **7\.1 regression: mapped type over keyof \({} \| true\) resolves to {} \(bisected to \#65529\)**
 
@@ -253,7 +253,7 @@
  * [later](https://github.com/microsoft/TypeScript/issues/65730#issuecomment-7283224134) **RyanCavanaugh** said "@camc314 you have super-human levels of "additional information" 😅"
  * [later](https://github.com/microsoft/TypeScript/issues/65730#issuecomment-7283225357) **MartinJohns** said "Camerons response almost looks like a human wrote it. Amazing!"
 
-### [Issue microsoft/TypeScript#65731](https://github.com/microsoft/TypeScript/issues/65731) (Open)
+### [Issue microsoft/TypeScript#65731](https://github.com/microsoft/TypeScript/issues/65731) (Open, `Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Declaration emit produces a syntax error \(\`export default namespace\`\) for expando members of a JS \`export default class\`**
 

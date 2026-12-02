@@ -1,6 +1,6 @@
 # Report for 2026-11-26 (Thursday, November 26th, 2026)
 
-12 different users commented on 24 different issues.
+12 different users commented on 25 different issues.
 
 ## Activity Summary
 
@@ -45,7 +45,7 @@
  * created by **ktfth**
  * (today) **jakebailey** closed the issue
 
-### [Issue microsoft/TypeScript#65697](https://github.com/microsoft/TypeScript/issues/65697) (Open)
+### [Issue microsoft/TypeScript#65697](https://github.com/microsoft/TypeScript/issues/65697) (Closed, `Bug`, `Domain: Content Mappers`, **andrewbranch**)
 
 **Content mapper: Relative import does not fall back to type definition file when original file not in \`include\` array**
 
@@ -61,16 +61,16 @@
 
  * created by **evdama**
 
-### [PR microsoft/TypeScript#65699](https://github.com/microsoft/TypeScript/pull/65699) (Open, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65699](https://github.com/microsoft/TypeScript/pull/65699) (Closed, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
 
 **Fix language service crash on super type arguments before a template literal**
 
-*Fix language service crashes by preserving type arguments in `super<T>` before tagged template literals and correctly resolving references within them.*
+*Fix a language service crash when querying references or highlights for type parameters in `super<T>` followed by a template literal.*
 
  * created by **jakebailey**
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **jakebailey**
 
-### [Issue microsoft/TypeScript#65700](https://github.com/microsoft/TypeScript/issues/65700) (Open, `Bug`, **RyanCavanaugh**, **Copilot**)
+### [Issue microsoft/TypeScript#65700](https://github.com/microsoft/TypeScript/issues/65700) (Closed, `Bug`, **RyanCavanaugh**, **Copilot**)
 
 **\`tsc \-\-showConfig\` exits 0 and prints a config when tsconfig\.json has option errors \(6\.0 reported them\)**
 
@@ -98,7 +98,7 @@
  * **typescript-automation[bot]** added label `For Uncommitted Bug`
  * (today) **jakebailey** closed the issue
 
-### [Issue microsoft/TypeScript#65703](https://github.com/microsoft/TypeScript/issues/65703) (Open, `Bug`, **ahejlsberg**, **Copilot**)
+### [Issue microsoft/TypeScript#65703](https://github.com/microsoft/TypeScript/issues/65703) (Closed, `Bug`, **ahejlsberg**, **Copilot**)
 
 **TS 7 folds \`\(2 \*\* 63\) \*\* 3\` in an enum to a negative value**
 
@@ -120,7 +120,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65704#issuecomment-7205910317) **typescript-automation[bot]** reported that the DT tests produced a branch-only TypeScript compile error in d3-selection at the specified test line
  * (today) **jakebailey** closed the issue
 
-### [Issue microsoft/TypeScript#65705](https://github.com/microsoft/TypeScript/issues/65705) (Open)
+### [Issue microsoft/TypeScript#65705](https://github.com/microsoft/TypeScript/issues/65705) (Open, `Bug`)
 
 **Regression from 6\.0: at ES2015/ES2016, \`super\[k\]\` in a nested async arrow returns the accessor object when the async method writes to \`super\` later**
 
@@ -128,7 +128,7 @@
 
  * created by **ktfth**
 
-### [Issue microsoft/TypeScript#65706](https://github.com/microsoft/TypeScript/issues/65706) (Open)
+### [Issue microsoft/TypeScript#65706](https://github.com/microsoft/TypeScript/issues/65706) (Open, `Needs Investigation`, **andrewbranch**)
 
 **Content mappers: the editor reports TS6307 for a supplemental output of a file in a referenced project**
 
@@ -136,7 +136,7 @@
 
  * created by **magurotuna**
 
-### [Issue microsoft/TypeScript#65707](https://github.com/microsoft/TypeScript/issues/65707) (Open)
+### [Issue microsoft/TypeScript#65707](https://github.com/microsoft/TypeScript/issues/65707) (Open, `Needs Investigation`, **andrewbranch**)
 
 **Content mappers: \`tsc \-p\` reports TS6307 for a mapped file of a referenced project, but \`tsc \-b\` does not**
 

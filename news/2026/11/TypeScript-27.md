@@ -58,7 +58,7 @@
  * [6 weeks ago](https://github.com/microsoft/TypeScript/pull/64726#issuecomment-6098553897) **mahesh-desu** said "@microsoft-github-policy-service agree"
  * [today](https://github.com/microsoft/TypeScript/pull/64726#issuecomment-7236045487) **typescript-automation[bot]** said "The TypeScript team hasn't accepted the linked issue #23185. If you can get it accepted, this PR will have a better chance of being reviewed."
 
-### [Issue microsoft/TypeScript#65703](https://github.com/microsoft/TypeScript/issues/65703) (Open, `Bug`, **ahejlsberg**, **Copilot**)
+### [Issue microsoft/TypeScript#65703](https://github.com/microsoft/TypeScript/issues/65703) (Closed, `Bug`, **ahejlsberg**, **Copilot**)
 
 **TS 7 folds \`\(2 \*\* 63\) \*\* 3\` in an enum to a negative value**
 
@@ -87,7 +87,7 @@
  * [later](https://github.com/microsoft/TypeScript/issues/65709#issuecomment-7240892805) **ahejlsberg** explained that the issue arose from type ordering during inference between `ModelRef<Item[]>` and `Ref<T[]> | T[]`, noting that stable type ordering in TS 7.0 and later selected a different candidate
  * **ahejlsberg** added label `Working as Intended`
 
-### [Issue microsoft/TypeScript#65710](https://github.com/microsoft/TypeScript/issues/65710) (Open)
+### [Issue microsoft/TypeScript#65710](https://github.com/microsoft/TypeScript/issues/65710) (Open, `Not a Defect`)
 
 **TS2563 drops errors in a later file depending on file order and \`\-\-checkers\`**
 
@@ -168,7 +168,7 @@
  * created by **smg99**
  * **typescript-automation[bot]** added label `For Backlog Bug`
 
-### [PR microsoft/TypeScript#65716](https://github.com/microsoft/TypeScript/pull/65716) (Open, `Author: Team`, `For Uncommitted Bug`, **ahejlsberg**, **Copilot**)
+### [PR microsoft/TypeScript#65716](https://github.com/microsoft/TypeScript/pull/65716) (Closed, `Author: Team`, `For Uncommitted Bug`, **ahejlsberg**, **Copilot**)
 
 **Fix enum exponentiation folding at the int64 boundary**
 

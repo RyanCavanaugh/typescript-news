@@ -60,7 +60,7 @@
  * (9 weeks ago) **ChloeVPin** closed the issue
  * [later](https://github.com/microsoft/TypeScript/issues/64390#issuecomment-7256027838) **benglewis** asked whether TypeScript 7 was expected to silently accept incompatible assignments when comparison reached its depth limit, noting that TypeScript 5.9.3 reported TS2321 while the 7.1 beta exited without a diagnostic
 
-### [Issue microsoft/TypeScript#64533](https://github.com/microsoft/TypeScript/issues/64533) (Open, `API Request`, **andrewbranch**)
+### [Issue microsoft/TypeScript#64533](https://github.com/microsoft/TypeScript/issues/64533) (Closed, `API Request`, **andrewbranch**)
 
 **\[API\] Expose some type checker features  that were available in TS6**
 
@@ -80,7 +80,7 @@
  * (3 days ago) **typescript-automation[bot]** added label `For Backlog Bug`, and removed label `For Uncommitted Bug`
  * [today](https://github.com/microsoft/TypeScript/pull/65652#issuecomment-7246413955) **benpsnyder** described a change making diagnostics for inherited `contentMappers` entries omit locations while retaining locations for entries declared in the child `tsconfig.json`
 
-### [Issue microsoft/TypeScript#65703](https://github.com/microsoft/TypeScript/issues/65703) (Open, `Bug`, **ahejlsberg**, **Copilot**)
+### [Issue microsoft/TypeScript#65703](https://github.com/microsoft/TypeScript/issues/65703) (Closed, `Bug`, **ahejlsberg**, **Copilot**)
 
 **TS 7 folds \`\(2 \*\* 63\) \*\* 3\` in an enum to a negative value**
 
@@ -124,7 +124,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65719#issuecomment-7242370150) **unalivin** said "@microsoft-github-policy-service agree"
  * [today](https://github.com/microsoft/TypeScript/pull/65719#issuecomment-7244938694) **unalivin** said "Pushed a573f67 covering the noEmitOnError=false/true cases for the mixed good/bad project test. Tests under tsc/internal/execute pass locally. The workflows need maintainer approval to run."
 
-### [PR microsoft/TypeScript#65720](https://github.com/microsoft/TypeScript/pull/65720) (Open, `For Backlog Bug`)
+### [PR microsoft/TypeScript#65720](https://github.com/microsoft/TypeScript/pull/65720) (Closed, `For Backlog Bug`)
 
 **Preserve nested CommonJS bindings in declaration emit**
 
@@ -165,7 +165,7 @@
  * created by **smg99**
  * **typescript-automation[bot]** added label `For Uncommitted Bug`
 
-### [Issue microsoft/TypeScript#65724](https://github.com/microsoft/TypeScript/issues/65724) (Open)
+### [Issue microsoft/TypeScript#65724](https://github.com/microsoft/TypeScript/issues/65724) (Open, `Bug`)
 
 **Parser splits JSX from a following computed property access, call, or template literal**
 
@@ -173,7 +173,7 @@
 
  * created by **magic-akari**
 
-### [PR microsoft/TypeScript#65725](https://github.com/microsoft/TypeScript/pull/65725) (Open, `For Uncommitted Bug`)
+### [PR microsoft/TypeScript#65725](https://github.com/microsoft/TypeScript/pull/65725) (Open, `For Backlog Bug`)
 
 **Parse JSX elements and fragments as primary expressions**
 
@@ -182,7 +182,7 @@
  * created by **magic-akari**
  * **typescript-automation[bot]** added label `For Uncommitted Bug`
 
-### [Issue microsoft/TypeScript#65726](https://github.com/microsoft/TypeScript/issues/65726) (Open, `Working as Intended`)
+### [Issue microsoft/TypeScript#65726](https://github.com/microsoft/TypeScript/issues/65726) (Closed, `Working as Intended`)
 
 **7\.1 regression: mapped type over keyof \({} \| true\) resolves to {} \(bisected to \#65529\)**
 
