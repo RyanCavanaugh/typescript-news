@@ -1,6 +1,6 @@
 # Report for 2026-12-01 (Tuesday, December 1st, 2026)
 
-17 different users commented on 28 different issues.
+17 different users commented on 31 different issues.
 
 ## Recommended Actions
 
@@ -195,7 +195,7 @@
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **jakebailey**
  * (today) **jakebailey** closed the issue
 
-### [Issue microsoft/TypeScript#65751](https://github.com/microsoft/TypeScript/issues/65751) (Open)
+### [Issue microsoft/TypeScript#65751](https://github.com/microsoft/TypeScript/issues/65751) (Open, `External`)
 
 **TS7 LSP: closing one URI of a file drops the open text of another URI naming the same file \(file:///D:/… and file:///d:/…\)**
 
@@ -214,7 +214,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65752#issuecomment-7330117334) **ahejlsberg** explained that a nine-year-old issue stemmed from #17984 incorrectly reusing relation results when canonicalized type parameter references also appeared in non-canonicalized nested type arguments
  * **ahejlsberg** added to milestone `TypeScript 7.1.1 RC`
 
-### [PR microsoft/TypeScript#65753](https://github.com/microsoft/TypeScript/pull/65753) (Open, `Author: Team`, `For Uncommitted Bug`, **andrewbranch**)
+### [PR microsoft/TypeScript#65753](https://github.com/microsoft/TypeScript/pull/65753) (Closed, `Author: Team`, `For Uncommitted Bug`, **andrewbranch**)
 
 **Fix NodeBuilder porting bug**
 
@@ -239,7 +239,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65754#issuecomment-7332177814) **typescript-automation[bot]** reported that testing the top 400 repositories with `tsc` showed no differences between the baseline and PR and that everything looked good
  * [today](https://github.com/microsoft/TypeScript/pull/65754#issuecomment-7333350310) **jakebailey** described another type-collision case involving constrained generics and reported that keying on actual types appeared performance-neutral on xstate/vscode
 
-### [PR microsoft/TypeScript#65755](https://github.com/microsoft/TypeScript/pull/65755) (Open, `For Uncommitted Bug`)
+### [PR microsoft/TypeScript#65755](https://github.com/microsoft/TypeScript/pull/65755) (Open, `For Backlog Bug`)
 
 **fix\(compiler\): invalidate diagnostics for changed module augmentations**
 
@@ -259,7 +259,7 @@
  * (today) **dependabot[bot]** added labels `dependencies`, `javascript`
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`
 
-### [PR microsoft/TypeScript#65757](https://github.com/microsoft/TypeScript/pull/65757) (Open, `For Uncommitted Bug`)
+### [PR microsoft/TypeScript#65757](https://github.com/microsoft/TypeScript/pull/65757) (Closed, `For Uncommitted Bug`)
 
 **Fix 64769**
 

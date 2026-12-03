@@ -224,7 +224,7 @@
  * (today) **dependabot[bot]** added labels `dependencies`, `github_actions`
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, `For Uncommitted Bug`
 
-### [Issue microsoft/TypeScript#65728](https://github.com/microsoft/TypeScript/issues/65728) (Open)
+### [Issue microsoft/TypeScript#65728](https://github.com/microsoft/TypeScript/issues/65728) (Open, `Bug`, `Domain: JSDoc`)
 
 **JS: \`import\(\)\` type in a JSDoc cast under a top\-level \`await\` reports TS2307**
 
@@ -232,7 +232,7 @@
 
  * created by **johnsoncodehk**
 
-### [Issue microsoft/TypeScript#65729](https://github.com/microsoft/TypeScript/issues/65729) (Open)
+### [Issue microsoft/TypeScript#65729](https://github.com/microsoft/TypeScript/issues/65729) (Open, `Needs More Info`)
 
 **tsc\.exe on Windows fails to resolve @types/\* junctions \(TS2688\) when run from a long path**
 

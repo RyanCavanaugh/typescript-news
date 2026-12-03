@@ -1,6 +1,6 @@
 # Report for 2026-11-30 (Monday, November 30th, 2026)
 
-18 different users commented on 81 different issues.
+18 different users commented on 82 different issues.
 
 ## Recommended Actions
 
@@ -468,7 +468,7 @@
  * **ahejlsberg** added label `Not a Defect`
  * (today) **ahejlsberg** closed the issue
 
-### [Issue microsoft/TypeScript#65710](https://github.com/microsoft/TypeScript/issues/65710) (Open, `Not a Defect`)
+### [Issue microsoft/TypeScript#65710](https://github.com/microsoft/TypeScript/issues/65710) (Closed, `Not a Defect`)
 
 **TS2563 drops errors in a later file depending on file order and \`\-\-checkers\`**
 
@@ -682,7 +682,7 @@
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Milestone Bug`, and assigned to **andrewbranch**
  * (today) **andrewbranch** closed the issue
 
-### [PR microsoft/TypeScript#65741](https://github.com/microsoft/TypeScript/pull/65741) (Open, `For Backlog Bug`)
+### [PR microsoft/TypeScript#65741](https://github.com/microsoft/TypeScript/pull/65741) (Closed, `For Backlog Bug`)
 
 **Reject U\+0085 and U\+200B as source whitespace**
 
@@ -693,7 +693,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65741#issuecomment-7290950884) **arminazimi** said "@microsoft-github-policy-service agree"
  * [today](https://github.com/microsoft/TypeScript/pull/65741#issuecomment-7292927956) **RyanCavanaugh** said "Why not remove those cases from IsWhiteSpaceSingleLine instead?"
 
-### [Issue microsoft/TypeScript#65742](https://github.com/microsoft/TypeScript/issues/65742) (Open)
+### [Issue microsoft/TypeScript#65742](https://github.com/microsoft/TypeScript/issues/65742) (Open, `Bug`, `Domain: check: Contextual Types`)
 
 **\`\(\) =\> NoInfer\<T\>\` rejects \`async \(\) =\> Promise\.reject\(\.\.\.\)\`, which \`\(\) =\> T\` accepts**
 
@@ -747,7 +747,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65746#issuecomment-7297307733) **typescript-automation[bot]** reported that the requested performance run results were available and included baseline-versus-PR comparison data
  * [today](https://github.com/microsoft/TypeScript/pull/65746#issuecomment-7298242158) **typescript-automation[bot]** reported that testing the top 400 repositories with tsc showed no differences between the baseline and PR, with everything looking good
 
-### [Issue microsoft/TypeScript#65747](https://github.com/microsoft/TypeScript/issues/65747) (Open)
+### [Issue microsoft/TypeScript#65747](https://github.com/microsoft/TypeScript/issues/65747) (Open, `Bug`, `Domain: Declaration Emit`, **RyanCavanaugh**, **Copilot**)
 
 **tsgo: panic "Unhandled top\-level node in declaration emit: KindBindingElement" when a destructured binding shadowing a function gets a property assignment**
 

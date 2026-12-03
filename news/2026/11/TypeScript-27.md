@@ -87,7 +87,7 @@
  * [later](https://github.com/microsoft/TypeScript/issues/65709#issuecomment-7240892805) **ahejlsberg** explained that the issue arose from type ordering during inference between `ModelRef<Item[]>` and `Ref<T[]> | T[]`, noting that stable type ordering in TS 7.0 and later selected a different candidate
  * **ahejlsberg** added label `Working as Intended`
 
-### [Issue microsoft/TypeScript#65710](https://github.com/microsoft/TypeScript/issues/65710) (Open, `Not a Defect`)
+### [Issue microsoft/TypeScript#65710](https://github.com/microsoft/TypeScript/issues/65710) (Closed, `Not a Defect`)
 
 **TS2563 drops errors in a later file depending on file order and \`\-\-checkers\`**
 
@@ -95,7 +95,7 @@
 
  * created by **maschwenk**
 
-### [Issue microsoft/TypeScript#65711](https://github.com/microsoft/TypeScript/issues/65711) (Open)
+### [Issue microsoft/TypeScript#65711](https://github.com/microsoft/TypeScript/issues/65711) (Open, `Needs Investigation`, **johnfav03**)
 
 **\[ServerErrors\]\[JavaScript\] main**
 
@@ -112,7 +112,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65711#issuecomment-7228899664) **typescript-automation[bot]** reported a panic in custom/textDocument/sourceDefinition caused by an unexpected KindBinaryExpression trivia node, affecting mrdoob/three.js and providing raw error and replay artifacts
  * [today](https://github.com/microsoft/TypeScript/issues/65711#issuecomment-7228900536) **typescript-automation[bot]** reported a runtime slice-bounds panic while handling a cross-project `textDocument/implementation` request
 
-### [Issue microsoft/TypeScript#65712](https://github.com/microsoft/TypeScript/issues/65712) (Open)
+### [Issue microsoft/TypeScript#65712](https://github.com/microsoft/TypeScript/issues/65712) (Open, `Needs Investigation`, **johnfav03**)
 
 **\[ServerErrors\]\[TypeScript\] main**
 
@@ -178,7 +178,7 @@
  * (later) **ahejlsberg** assigned to **Copilot**, **ahejlsberg**
  * (later) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`
 
-### [Issue microsoft/TypeScript#65717](https://github.com/microsoft/TypeScript/issues/65717) (Open)
+### [Issue microsoft/TypeScript#65717](https://github.com/microsoft/TypeScript/issues/65717) (Open, `Bug`, `Domain: tsc: --incremental`)
 
 **\`\-\-incremental\` keeps a stale TS2451 after a module augmentation is removed**
 
