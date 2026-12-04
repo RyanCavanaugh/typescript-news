@@ -163,7 +163,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65743#issuecomment-7328040387) **RyanCavanaugh** said "@copilot you're duplicating code here with the es2020 transform, try to refactor this so it's not so duplicative"
  * [today](https://github.com/microsoft/TypeScript/pull/65743#issuecomment-7328767670) **Copilot** reported refactoring the ES2020 lowering logic into a shared `optionalChainLowering` engine, removing duplication while preserving existing behavior, and noted an uncovered emit change for optional call chains
 
-### [PR microsoft/TypeScript#65748](https://github.com/microsoft/TypeScript/pull/65748) (Open, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65748](https://github.com/microsoft/TypeScript/pull/65748) (Closed, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
 
 **Update HTML Sanitizer and WebTransport DOM types**
 
@@ -203,7 +203,7 @@
 
  * created by **YevheniiKotyrlo**
 
-### [Issue microsoft/TypeScript#65752](https://github.com/microsoft/TypeScript/issues/65752) (Open, `Bug`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65752](https://github.com/microsoft/TypeScript/issues/65752) (Closed, `Bug`, **ahejlsberg**)
 
 **Assignability of generic references depends on an earlier check of different type parameters \(unsound\)**
 
@@ -223,7 +223,7 @@
  * created by **andrewbranch**
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **andrewbranch**
 
-### [PR microsoft/TypeScript#65754](https://github.com/microsoft/TypeScript/pull/65754) (Open, `Author: Team`, `For Milestone Bug`, **ahejlsberg**)
+### [PR microsoft/TypeScript#65754](https://github.com/microsoft/TypeScript/pull/65754) (Closed, `Author: Team`, `For Milestone Bug`, **ahejlsberg**)
 
 **Fix issue related to canonicalization of type references in relation caches**
 

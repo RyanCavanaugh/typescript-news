@@ -1,6 +1,6 @@
 # Report for 2026-12-02 (Wednesday, December 2nd, 2026)
 
-20 different users commented on 50 different issues.
+20 different users commented on 52 different issues.
 
 ## Recommended Actions
 
@@ -126,7 +126,7 @@
  * [1 week ago](https://github.com/microsoft/TypeScript/issues/65674#issuecomment-7174144096) **camc314** mentioned changing oxc’s behavior to align with TypeScript, then reconsidering it as a TypeScript bug and planning to submit a PR
  * (today) **RyanCavanaugh** added labels `Bug`, `Domain: Parser`, and set milestone to `Backlog`
 
-### [Issue microsoft/TypeScript#65678](https://github.com/microsoft/TypeScript/issues/65678) (Open, `Duplicate`)
+### [Issue microsoft/TypeScript#65678](https://github.com/microsoft/TypeScript/issues/65678) (Closed, `Duplicate`)
 
 **panic on invalid thenable yields in async generators**
 
@@ -321,7 +321,7 @@
  * (yesterday) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **andrewbranch**
  * (today) **andrewbranch** closed the issue
 
-### [PR microsoft/TypeScript#65754](https://github.com/microsoft/TypeScript/pull/65754) (Open, `Author: Team`, `For Milestone Bug`, **ahejlsberg**)
+### [PR microsoft/TypeScript#65754](https://github.com/microsoft/TypeScript/pull/65754) (Closed, `Author: Team`, `For Milestone Bug`, **ahejlsberg**)
 
 **Fix issue related to canonicalization of type references in relation caches**
 

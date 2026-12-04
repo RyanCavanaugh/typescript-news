@@ -290,7 +290,7 @@
  * [2 weeks ago](https://github.com/microsoft/TypeScript/pull/65437#issuecomment-6785103088) **typescript-automation[bot]** reported that comparing `baseline` and `pr` across the top 1,000 repositories revealed a new `ArrayBufferLike` versus `ArrayBuffer` type error in crynta/terax-ai and requested investigation
  * (today) **jakebailey** closed the issue
 
-### [PR microsoft/TypeScript#65487](https://github.com/microsoft/TypeScript/pull/65487) (Open, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65487](https://github.com/microsoft/TypeScript/pull/65487) (Closed, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
 
 **Update DOM types**
 
@@ -755,7 +755,7 @@
 
  * created by **mistyhey**
 
-### [PR microsoft/TypeScript#65748](https://github.com/microsoft/TypeScript/pull/65748) (Open, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65748](https://github.com/microsoft/TypeScript/pull/65748) (Closed, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
 
 **Update HTML Sanitizer and WebTransport DOM types**
 
