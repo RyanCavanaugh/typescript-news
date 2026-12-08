@@ -133,7 +133,7 @@
  * (12 weeks ago) **typescript-automation[bot]** added labels `For Milestone Bug`, `For Uncommitted Bug`, and removed label `For Milestone Bug`
  * **typescript-automation[bot]** added label `Author: Team`
 
-### [PR microsoft/TypeScript#64200](https://github.com/microsoft/TypeScript/pull/64200) (Open, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
+### [PR microsoft/TypeScript#64200](https://github.com/microsoft/TypeScript/pull/64200) (Closed, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Error on conflicting global test directives; fix tests with duplicate directives**
 
@@ -162,7 +162,7 @@
  * [10 weeks ago](https://github.com/microsoft/TypeScript/pull/64330#issuecomment-5824369770) **graphemecluster** said "An identical patch should be applied to replaceAll (I did in #64442, but even if my fix weren't desirable after all, aligning replace with replaceAll would still be worthwhile.)"
  * **typescript-automation[bot]** added label `Author: Team`
 
-### [PR microsoft/TypeScript#64606](https://github.com/microsoft/TypeScript/pull/64606) (Open, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
+### [PR microsoft/TypeScript#64606](https://github.com/microsoft/TypeScript/pull/64606) (Closed, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Fix tsc launcher compatibility with Node\.js 16 and 18**
 
@@ -331,7 +331,7 @@
  * (2 weeks ago) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **gabritto**
  * [today](https://github.com/microsoft/TypeScript/pull/65582#issuecomment-7398845682) **andrewbranch** said "One link to add: https://marketplace.visualstudio.com/items?itemName=andrewbranch.vscode-content-mapper-inspector"
 
-### [PR microsoft/TypeScript#65665](https://github.com/microsoft/TypeScript/pull/65665) (Open, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65665](https://github.com/microsoft/TypeScript/pull/65665) (Closed, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
 
 **Fix more LS escaping related bugs**
 
@@ -416,7 +416,7 @@
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **DanielRosenwasser**
  * (today) **jakebailey** closed the issue
 
-### [Issue microsoft/TypeScript#65775](https://github.com/microsoft/TypeScript/issues/65775) (Open)
+### [Issue microsoft/TypeScript#65775](https://github.com/microsoft/TypeScript/issues/65775) (Open, `Bug`)
 
 **\-\-rewriteRelativeImportExtensions helpers not emitted for global/script files**
 
@@ -424,7 +424,7 @@
 
  * created by **DanielRosenwasser**
 
-### [PR microsoft/TypeScript#65776](https://github.com/microsoft/TypeScript/pull/65776) (Open, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65776](https://github.com/microsoft/TypeScript/pull/65776) (Closed, `Domain: Performance`, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
 
 **Skip return\-type inference once parameters infer all type arguments**
 
@@ -440,11 +440,11 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65776#issuecomment-7392652041) **jakebailey** said "Followup was a bad term, I should have said "found while looking at", because this fell out of a profile on a test of interest (complexRecursiveCollections)."
  * [today](https://github.com/microsoft/TypeScript/pull/65776#issuecomment-7393773789) **typescript-automation[bot]** reported that testing the top 400 repositories with tsc showed no differences between the baseline and PR, with everything looking good
 
-### [PR microsoft/TypeScript#65777](https://github.com/microsoft/TypeScript/pull/65777) (Open, `Author: Team`, `For Backlog Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65777](https://github.com/microsoft/TypeScript/pull/65777) (Closed, `Author: Team`, `For Backlog Bug`, **jakebailey**)
 
 **Keep target type parameters when relating generic signatures**
 
-*Preserve instantiated target type parameters when relating generic signatures to prevent variable capture, broken constraints, and hidden type errors.*
+*Preserve cloned target type parameters when relating generic signatures to prevent variable capture, constraint mismatches, and hidden type errors.*
 
  * created by **jakebailey**
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `Author: Team`, `For Backlog Bug`, and assigned to **jakebailey**
@@ -456,7 +456,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65777#issuecomment-7392950820) **jakebailey** said "I'll note that #65776 basically cancels out the increases above"
  * [today](https://github.com/microsoft/TypeScript/pull/65777#issuecomment-7393941706) **typescript-automation[bot]** reported that testing the top 400 repositories with tsc showed no differences between the baseline and PR, with everything looking good
 
-### [PR microsoft/TypeScript#65778](https://github.com/microsoft/TypeScript/pull/65778) (Open, `Author: Team`, `For Uncommitted Bug`, **andrewbranch**)
+### [PR microsoft/TypeScript#65778](https://github.com/microsoft/TypeScript/pull/65778) (Closed, `Author: Team`, `For Uncommitted Bug`, **andrewbranch**)
 
 **astnav: Expand coverage, remove Node dependency, fix bugs**
 
@@ -488,7 +488,7 @@
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **DanielRosenwasser**
  * (today) **jakebailey** closed the issue
 
-### [Issue microsoft/TypeScript#65781](https://github.com/microsoft/TypeScript/issues/65781) (Open)
+### [Issue microsoft/TypeScript#65781](https://github.com/microsoft/TypeScript/issues/65781) (Open, `Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Assertion failure for document highlights on decorator preceding non\-class expression**
 
@@ -496,7 +496,7 @@
 
  * created by **DanielRosenwasser**
 
-### [Issue microsoft/TypeScript#65782](https://github.com/microsoft/TypeScript/issues/65782) (Open)
+### [Issue microsoft/TypeScript#65782](https://github.com/microsoft/TypeScript/issues/65782) (Open, `Bug`)
 
 **Missing \`WebAssembly\.Suspending\` and \`WebAssembly\.promising\`**
 
@@ -523,7 +523,7 @@
  * **typescript-automation[bot]** added label `For Backlog Bug`
  * [today](https://github.com/microsoft/TypeScript/pull/65784#issuecomment-7401928334) **neoLsH** confirmed the issue was reproduced and fixed the lookup-boundary check, added regression and IIFE tests, and reported that the full test suite passed
 
-### [Issue microsoft/TypeScript#65785](https://github.com/microsoft/TypeScript/issues/65785) (Open)
+### [Issue microsoft/TypeScript#65785](https://github.com/microsoft/TypeScript/issues/65785) (Open, `Bug`)
 
 **Auto\-import offers an export twice when a module augmentation with a non\-relative name declares it too**
 
@@ -541,7 +541,7 @@
  * (later) **typescript-automation[bot]** added labels `For Backlog Bug`, `For Backlog Bug`
  * [later](https://github.com/microsoft/TypeScript/pull/65786#issuecomment-7410639683) **Pyeong-an** said "@microsoft-github-policy-service agree"
 
-### [Issue microsoft/TypeScript#65787](https://github.com/microsoft/TypeScript/issues/65787) (Open)
+### [Issue microsoft/TypeScript#65787](https://github.com/microsoft/TypeScript/issues/65787) (Closed)
 
 **"Extract to constant" is offered on a literal type inside a conditional type and produces TS2749**
 

@@ -88,7 +88,7 @@
  * **jakebailey** added label `Domain: Performance`
  * (today) **jakebailey** closed the issue
 
-### [PR microsoft/TypeScript#65650](https://github.com/microsoft/TypeScript/pull/65650) (Open, `For Backlog Bug`)
+### [PR microsoft/TypeScript#65650](https://github.com/microsoft/TypeScript/pull/65650) (Closed, `Domain: Performance`, `For Backlog Bug`)
 
 **Coalesce concurrent async source file requests**
 
@@ -99,7 +99,7 @@
  * [1 week ago](https://github.com/microsoft/TypeScript/pull/65650#issuecomment-7120886375) **emerardd** said "@microsoft-github-policy-service agree"
  * [today](https://github.com/microsoft/TypeScript/pull/65650#issuecomment-7317482590) **andrewbranch** said "Lint is failing"
 
-### [PR microsoft/TypeScript#65665](https://github.com/microsoft/TypeScript/pull/65665) (Open, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65665](https://github.com/microsoft/TypeScript/pull/65665) (Closed, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
 
 **Fix more LS escaping related bugs**
 
@@ -195,7 +195,7 @@
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **jakebailey**
  * (today) **jakebailey** closed the issue
 
-### [Issue microsoft/TypeScript#65751](https://github.com/microsoft/TypeScript/issues/65751) (Open, `External`)
+### [Issue microsoft/TypeScript#65751](https://github.com/microsoft/TypeScript/issues/65751) (Closed, `External`)
 
 **TS7 LSP: closing one URI of a file drops the open text of another URI naming the same file \(file:///D:/… and file:///d:/…\)**
 

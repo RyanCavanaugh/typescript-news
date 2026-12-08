@@ -1,6 +1,6 @@
 # Report for 2026-12-02 (Wednesday, December 2nd, 2026)
 
-20 different users commented on 52 different issues.
+20 different users commented on 55 different issues.
 
 ## Recommended Actions
 
@@ -176,7 +176,7 @@
  * (today) **RyanCavanaugh** added label `Bug`, set milestone to `Backlog`, and assigned to **Copilot**, **RyanCavanaugh**
  * (today) **RyanCavanaugh** closed the issue
 
-### [Issue microsoft/TypeScript#65694](https://github.com/microsoft/TypeScript/issues/65694) (Open, `Bug`, **RyanCavanaugh**, **Copilot**)
+### [Issue microsoft/TypeScript#65694](https://github.com/microsoft/TypeScript/issues/65694) (Closed, `Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Regression from 6\.0: inside a namespace, a lowercase JSX tag is emitted as the namespace member of the same name \(\`\<label\>\` becomes \`createElement\(App\.label\)\`\)**
 
@@ -293,7 +293,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65743#issuecomment-7362251062) **RyanCavanaugh** said "@copilot fix the CR comments, or if they're already addressed, mark them as such"
  * [today](https://github.com/microsoft/TypeScript/pull/65743#issuecomment-7362326914) **Copilot** reported that all seven review items were addressed in commit 8b37bcd15, including regression coverage and a test rename, but the threads remained open because they could not mark them resolved
 
-### [Issue microsoft/TypeScript#65747](https://github.com/microsoft/TypeScript/issues/65747) (Open, `Bug`, `Domain: Declaration Emit`, **RyanCavanaugh**, **Copilot**)
+### [Issue microsoft/TypeScript#65747](https://github.com/microsoft/TypeScript/issues/65747) (Closed, `Bug`, `Domain: Declaration Emit`, **RyanCavanaugh**, **Copilot**)
 
 **tsgo: panic "Unhandled top\-level node in declaration emit: KindBindingElement" when a destructured binding shadowing a function gets a property assignment**
 
@@ -302,7 +302,7 @@
  * created by **mistyhey**
  * (today) **RyanCavanaugh** added labels `Bug`, `Domain: Declaration Emit`, set milestone to `Backlog`, and assigned to **Copilot**, **RyanCavanaugh**
 
-### [Issue microsoft/TypeScript#65751](https://github.com/microsoft/TypeScript/issues/65751) (Open, `External`)
+### [Issue microsoft/TypeScript#65751](https://github.com/microsoft/TypeScript/issues/65751) (Closed, `External`)
 
 **TS7 LSP: closing one URI of a file drops the open text of another URI naming the same file \(file:///D:/… and file:///d:/…\)**
 
@@ -381,7 +381,7 @@
  * (today) **RyanCavanaugh** assigned to **Copilot**, **RyanCavanaugh**
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`
 
-### [PR microsoft/TypeScript#65760](https://github.com/microsoft/TypeScript/pull/65760) (Open, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
+### [PR microsoft/TypeScript#65760](https://github.com/microsoft/TypeScript/pull/65760) (Closed, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Respect lexical shadowing when binding expando assignments**
 
@@ -404,7 +404,7 @@
  * (today) **typescript-automation[bot]** added labels `For Uncommitted Bug`, `Author: Team`
  * (today) **RyanCavanaugh** closed the issue
 
-### [PR microsoft/TypeScript#65762](https://github.com/microsoft/TypeScript/pull/65762) (Open, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
+### [PR microsoft/TypeScript#65762](https://github.com/microsoft/TypeScript/pull/65762) (Closed, `Author: Team`, `For Uncommitted Bug`, **RyanCavanaugh**, **Copilot**)
 
 **Avoid qualifying intrinsic JSX tag names**
 
@@ -424,7 +424,7 @@
  * (today) **RyanCavanaugh** assigned to **Copilot**, **RyanCavanaugh**
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Milestone Bug`, `For Uncommitted Bug`, and removed label `For Milestone Bug`
 
-### [PR microsoft/TypeScript#65764](https://github.com/microsoft/TypeScript/pull/65764) (Open, `Author: Team`, `For Backlog Bug`, **RyanCavanaugh**)
+### [PR microsoft/TypeScript#65764](https://github.com/microsoft/TypeScript/pull/65764) (Closed, `Author: Team`, `For Backlog Bug`, **RyanCavanaugh**)
 
 **Don't treat U\+0085 and U\+200B as whitespace**
 
