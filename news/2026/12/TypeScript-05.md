@@ -23,7 +23,7 @@
  * [later](https://github.com/microsoft/TypeScript/issues/60331#issuecomment-7456571168) **vishruthasgowda** reported that the issue still reproduced on Windows with TypeScript 7.0.2, provided updated reproduction details and noted the repro needed a tsconfig change because downlevelIteration was removed, and offered to work on a fix
  * [later](https://github.com/microsoft/TypeScript/issues/60331#issuecomment-7457261933) **vishruthasgowda** reported that current main fixed the original TS2307 issue by emitting an import from mod2, while noting a new TS2883 diagnostic and offering to test a candidate fix
 
-### [Issue microsoft/TypeScript#65824](https://github.com/microsoft/TypeScript/issues/65824) (Open, `Domain: Performance`, `Possible Improvement`)
+### [Issue microsoft/TypeScript#65824](https://github.com/microsoft/TypeScript/issues/65824) (Closed, `Domain: Performance`, `Possible Improvement`)
 
 **\`transpileModule\` through \`typescript/sync\` is ~20% slower per call in 7\.1\.1\-rc than in 7\.1\.0\-beta**
 

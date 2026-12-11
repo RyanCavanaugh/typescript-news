@@ -9,7 +9,6 @@
     * @quassnoi reported that the issue remained broken in the latest development build and provided a reproduction link in [microsoft/TypeScript#53626](https://github.com/microsoft/TypeScript/issues/53626#issuecomment-7420823260)
     * @eshaanjain26 asked whether they could receive contributor recognition, such as a letter, certificate, or listing, for their analysis and contribution in [microsoft/TypeScript#64533](https://github.com/microsoft/TypeScript/issues/64533#issuecomment-7433053478)
     * @atscott asked for an update on plans to expose the missing LanguageService methods in API mode in [microsoft/TypeScript#64611](https://github.com/microsoft/TypeScript/issues/64611#issuecomment-7427392109)
-    * @wickstudio asked whether anything else was needed from their side in [microsoft/TypeScript#64900](https://github.com/microsoft/TypeScript/pull/64900#issuecomment-7427802175)
     * @theemaskedbandit provided reproduction details and a validated workaround while #65733 was under review in [microsoft/TypeScript#65731](https://github.com/microsoft/TypeScript/issues/65731#issuecomment-7420096380)
 
 ## Activity Summary
@@ -130,7 +129,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/64611#issuecomment-7427392109) **atscott** asked whether the missing LanguageService methods would still be exposed in API mode after the 7.1 RC
  * [today](https://github.com/microsoft/TypeScript/issues/64611#issuecomment-7427687463) **andrewbranch** said "Just opened, and on my list to review: #65815. Unfortunately, we ran out of time to include them in 7.1, as the only thing going in post-RC should be important bug fixes."
 
-### [PR microsoft/TypeScript#64900](https://github.com/microsoft/TypeScript/pull/64900) (Open, `For Backlog Bug`)
+### [PR microsoft/TypeScript#64900](https://github.com/microsoft/TypeScript/pull/64900) (Closed, `For Backlog Bug`)
 
 **Fix unused renaming detection in function types**
 
@@ -817,17 +816,17 @@
 
  * created by **maschwenk**
 
-### [PR microsoft/TypeScript#65818](https://github.com/microsoft/TypeScript/pull/65818) (Open, `Domain: Performance`, `For Uncommitted Bug`)
+### [PR microsoft/TypeScript#65818](https://github.com/microsoft/TypeScript/pull/65818) (Open, `Domain: Performance`, `For Uncommitted Bug`, **ahejlsberg**)
 
-**Skip deferred conditional types in return\-mapper contextual types**
+**Avoid cross\-product expansion of \`U & \(U \| null \| undefined\)\` intersections**
 
-*Avoid eagerly expanding deferred conditional types without instantiable branches in return-mapper contextual types to prevent excessive union complexity and compiler errors.*
+*Prevent intersection expansion from causing exponential type growth by reducing redundant nullable unions and avoiding TS2589/TS2590 errors.*
 
  * created by **maschwenk**
  * **typescript-automation[bot]** added label `For Uncommitted Bug`
  * **jakebailey** added label `Domain: Performance`
 
-### [Issue microsoft/TypeScript#65819](https://github.com/microsoft/TypeScript/issues/65819) (Open, `Bug`)
+### [Issue microsoft/TypeScript#65819](https://github.com/microsoft/TypeScript/issues/65819) (Closed, `Bug`)
 
 **JSDoc auto\-import use import type syntax in content\-mapper file**
 
@@ -863,14 +862,14 @@
 
 ### [PR microsoft/TypeScript#65823](https://github.com/microsoft/TypeScript/pull/65823) (Open, `For Backlog Bug`)
 
-**Fix crash on inherited \`export type \*\` members**
+**Exclude \`export type \*\` members from module namespace properties**
 
-*Fix a crash when accessing inherited `export type *` members by ensuring type-only exports are included in module layout lookup.*
+*Exclude `export type *` symbols from module namespace properties while preserving their availability in type-only positions.*
 
  * created by **maschwenk**
  * **typescript-automation[bot]** added label `For Uncommitted Bug`
 
-### [Issue microsoft/TypeScript#65824](https://github.com/microsoft/TypeScript/issues/65824) (Open, `Domain: Performance`, `Possible Improvement`)
+### [Issue microsoft/TypeScript#65824](https://github.com/microsoft/TypeScript/issues/65824) (Closed, `Domain: Performance`, `Possible Improvement`)
 
 **\`transpileModule\` through \`typescript/sync\` is ~20% slower per call in 7\.1\.1\-rc than in 7\.1\.0\-beta**
 

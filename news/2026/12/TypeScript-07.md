@@ -1,6 +1,6 @@
 # Report for 2026-12-07 (Monday, December 7th, 2026)
 
-26 different users commented on 37 different issues.
+26 different users commented on 38 different issues.
 
 ## Recommended Actions
 
@@ -90,18 +90,18 @@
  * created by **colinhacks**
  * (today) **RyanCavanaugh** added label `Bug`, and set milestone to `Backlog`
 
-### [PR microsoft/TypeScript#65818](https://github.com/microsoft/TypeScript/pull/65818) (Open, `Domain: Performance`, `For Uncommitted Bug`)
+### [PR microsoft/TypeScript#65818](https://github.com/microsoft/TypeScript/pull/65818) (Open, `Domain: Performance`, `For Uncommitted Bug`, **ahejlsberg**)
 
-**Skip deferred conditional types in return\-mapper contextual types**
+**Avoid cross\-product expansion of \`U & \(U \| null \| undefined\)\` intersections**
 
-*Avoid eagerly expanding deferred conditional types without instantiable branches in return-mapper contextual types to prevent excessive union complexity and compiler errors.*
+*Prevent intersection expansion from causing exponential type growth by reducing redundant nullable unions and avoiding TS2589/TS2590 errors.*
 
  * created by **maschwenk**
  * **typescript-automation[bot]** added label `For Uncommitted Bug`
  * **jakebailey** added label `Domain: Performance`
  * [later](https://github.com/microsoft/TypeScript/pull/65818#issuecomment-7521606265) **maschwenk** reverted the constraint-filtering change, adjusted deferred conditional type handling on the returnMapper path, and reported that MikroORM tests avoided TS2589 while reducing instantiations from 37.39M to 16.68M
 
-### [Issue microsoft/TypeScript#65824](https://github.com/microsoft/TypeScript/issues/65824) (Open, `Domain: Performance`, `Possible Improvement`)
+### [Issue microsoft/TypeScript#65824](https://github.com/microsoft/TypeScript/issues/65824) (Closed, `Domain: Performance`, `Possible Improvement`)
 
 **\`transpileModule\` through \`typescript/sync\` is ~20% slower per call in 7\.1\.1\-rc than in 7\.1\.0\-beta**
 
@@ -180,7 +180,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65831#issuecomment-7489731492) **RyanCavanaugh** said "This is a bot and not a very good one."
  * (today) **RyanCavanaugh** closed the issue
 
-### [Issue microsoft/TypeScript#65835](https://github.com/microsoft/TypeScript/issues/65835) (Open, `Not a Defect`)
+### [Issue microsoft/TypeScript#65835](https://github.com/microsoft/TypeScript/issues/65835) (Closed, `Not a Defect`)
 
 **TypeScript 'using' declaration incorrectly marked as value never read**
 
@@ -206,7 +206,7 @@
  * [later](https://github.com/microsoft/TypeScript/issues/65837#issuecomment-7513554924) **remcohaszing** explained that content mappers weakened `tsc`’s trust boundary and noted that the long `--runExternalCode` flag was inconvenient for frequent use
  * [later](https://github.com/microsoft/TypeScript/issues/65837#issuecomment-7513863759) **MartinJohns** raised a concern that users might run `tsc -b -x` without realizing the risks and suggested retaining the more explicit `--runExternalCode` flag or adding shell argument completion
 
-### [Issue microsoft/TypeScript#65838](https://github.com/microsoft/TypeScript/issues/65838) (Open, `Design Limitation`)
+### [Issue microsoft/TypeScript#65838](https://github.com/microsoft/TypeScript/issues/65838) (Closed, `Design Limitation`)
 
 **Regarding the behavior of \`\(\) =\> never\`**
 
@@ -218,7 +218,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65838#issuecomment-7487967942) **nmain** explained that explicit types were necessary for performance because control-flow graphs were built before type inference, preventing inferred never-returning calls from being modeled as unreachable without adding all calls and incurring excessive slowdown
  * **RyanCavanaugh** added label `Design Limitation`
 
-### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Open, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Open, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 RC regression: \`dict\['constructor'\]\` on an interface assumes the type of \`Object\.prototype\.constructor\`**
 
@@ -273,7 +273,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65843#issuecomment-7493752370) **RyanCavanaugh** said "Bot-farmed issue"
  * (today) **RyanCavanaugh** closed the issue
 
-### [Issue microsoft/TypeScript#65844](https://github.com/microsoft/TypeScript/issues/65844) (Open, `Duplicate`)
+### [Issue microsoft/TypeScript#65844](https://github.com/microsoft/TypeScript/issues/65844) (Closed)
 
 **GitHub Releases doesn't contain what's new**
 
@@ -351,7 +351,7 @@
  * created by **emerardd**
  * (today) **typescript-automation[bot]** added labels `For Backlog Bug`, `For Backlog Bug`
 
-### [Issue microsoft/TypeScript#65852](https://github.com/microsoft/TypeScript/issues/65852) (Open, `Needs Investigation`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65852](https://github.com/microsoft/TypeScript/issues/65852) (Open, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 regression: contravariant type parameter of mutually recursive interfaces no longer checked**
 
@@ -368,7 +368,7 @@
  * created by **caiotheodoro**
  * (later) **typescript-automation[bot]** added labels `For Backlog Bug`, `For Backlog Bug`
 
-### [Issue microsoft/TypeScript#65854](https://github.com/microsoft/TypeScript/issues/65854) (Open)
+### [Issue microsoft/TypeScript#65854](https://github.com/microsoft/TypeScript/issues/65854) (Open, `Bug`)
 
 **\`\-\-incremental\` keeps an error about a deleted file after a nested \`node\_modules\` folder is removed**
 

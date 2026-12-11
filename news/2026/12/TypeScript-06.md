@@ -1,6 +1,6 @@
 # Report for 2026-12-06 (Sunday, December 6th, 2026)
 
-10 different users commented on 14 different issues.
+10 different users commented on 16 different issues.
 
 ## Recommended Actions
 
@@ -21,7 +21,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65727#issuecomment-7468351746) **dependabot[bot]** said "Looks like these dependencies are updatable in another way, so this is no longer needed."
  * (today) **dependabot[bot]** closed the issue
 
-### [Issue microsoft/TypeScript#65824](https://github.com/microsoft/TypeScript/issues/65824) (Open, `Domain: Performance`, `Possible Improvement`)
+### [Issue microsoft/TypeScript#65824](https://github.com/microsoft/TypeScript/issues/65824) (Closed, `Domain: Performance`, `Possible Improvement`)
 
 **\`transpileModule\` through \`typescript/sync\` is ~20% slower per call in 7\.1\.1\-rc than in 7\.1\.0\-beta**
 
@@ -54,7 +54,7 @@
  * (today) **dependabot[bot]** added labels `dependencies`, `github_actions`, `dependencies`, `github_actions`
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`
 
-### [PR microsoft/TypeScript#65834](https://github.com/microsoft/TypeScript/pull/65834) (Open, `For Backlog Bug`)
+### [PR microsoft/TypeScript#65834](https://github.com/microsoft/TypeScript/pull/65834) (Closed, `For Backlog Bug`)
 
 **Allow reading an inherited property redeclared with declare in a field initializer**
 
@@ -64,7 +64,7 @@
  * **typescript-automation[bot]** added label `For Backlog Bug`
  * [today](https://github.com/microsoft/TypeScript/pull/65834#issuecomment-7474504385) **par333k** said "@microsoft-github-policy-service agree"
 
-### [Issue microsoft/TypeScript#65835](https://github.com/microsoft/TypeScript/issues/65835) (Open, `Not a Defect`)
+### [Issue microsoft/TypeScript#65835](https://github.com/microsoft/TypeScript/issues/65835) (Closed, `Not a Defect`)
 
 **TypeScript 'using' declaration incorrectly marked as value never read**
 
@@ -74,7 +74,7 @@
  * **sbatten** assigned to **dbaeumer**
  * **dbaeumer** unassigned **dbaeumer**
 
-### [PR microsoft/TypeScript#65836](https://github.com/microsoft/TypeScript/pull/65836) (Open, `For Backlog Bug`)
+### [PR microsoft/TypeScript#65836](https://github.com/microsoft/TypeScript/pull/65836) (Closed, `For Backlog Bug`)
 
 **Unwrap NoInfer when computing awaited types**
 
@@ -91,7 +91,7 @@
 
  * created by **remcohaszing**
 
-### [Issue microsoft/TypeScript#65838](https://github.com/microsoft/TypeScript/issues/65838) (Open, `Design Limitation`)
+### [Issue microsoft/TypeScript#65838](https://github.com/microsoft/TypeScript/issues/65838) (Closed, `Design Limitation`)
 
 **Regarding the behavior of \`\(\) =\> never\`**
 
@@ -103,7 +103,7 @@
  * [later](https://github.com/microsoft/TypeScript/issues/65838#issuecomment-7482696111) **MartinJohns** explained that calls to functions without explicit types are not treated as `never`-returning for narrowing, and that this limitation is intentional for performance reasons
  * [later](https://github.com/microsoft/TypeScript/issues/65838#issuecomment-7483909859) **abc-abc-ab** said "Why is it necessary to explicitly specify the types? If there is no such necessity, then the specifications for functions f and g should be made consistent."
 
-### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Open, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Open, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 RC regression: \`dict\['constructor'\]\` on an interface assumes the type of \`Object\.prototype\.constructor\`**
 
