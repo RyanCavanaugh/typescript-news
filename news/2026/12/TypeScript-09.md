@@ -178,7 +178,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65838#issuecomment-7571461476) **github-actions[bot]** said "This issue has been marked as "Design Limitation" and has seen no recent activity. It has been automatically closed for house-keeping purposes."
  * (today) **github-actions[bot]** closed the issue
 
-### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Open, `Not a Defect`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Closed, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 RC regression: \`dict\['constructor'\]\` on an interface assumes the type of \`Object\.prototype\.constructor\`**
 
@@ -417,7 +417,7 @@
  * (today) **typescript-automation[bot]** added labels `Author: Team`, `For Uncommitted Bug`, and assigned to **DanielRosenwasser**
  * (today) **andrewbranch** closed the issue
 
-### [Issue microsoft/TypeScript#65886](https://github.com/microsoft/TypeScript/issues/65886) (Open, `Duplicate`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65886](https://github.com/microsoft/TypeScript/issues/65886) (Open, `Bug`, `Domain: check: Order Dependence`, **ahejlsberg**)
 
 **7\.1 regression: declaration order of two recursive interfaces hides TS2322 \(6\.0\.3 and 7\.0\.2 hide it by check order\)**
 

@@ -1,6 +1,6 @@
 # Report for 2026-12-10 (Thursday, December 10th, 2026)
 
-27 different users commented on 48 different issues.
+27 different users commented on 50 different issues.
 
 ## Recommended Actions
 
@@ -33,7 +33,7 @@
  * (7 weeks ago) **RyanCavanaugh** added label `Bug`, set milestone to `TypeScript 7.1.1 RC`, and assigned to **johnfav03**
  * [today](https://github.com/microsoft/TypeScript/issues/64824#issuecomment-7594813288) **maschwenk** reported another reproducible language-server panic without circular `extends`, occurring after an edit, close, and two opens; identified an `OwnerCache.AddOwner` failure in extended-config snapshot handling and linked reproduction details in oxc-project/tsrs#1358
 
-### [Issue microsoft/TypeScript#64930](https://github.com/microsoft/TypeScript/issues/64930) (Open, `Not a Defect`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#64930](https://github.com/microsoft/TypeScript/issues/64930) (Closed, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 regression: circular type alias accepts an assignment it should reject \(opposite of \#64891\)**
 
@@ -49,7 +49,7 @@
 
 **\[api\] Own the configs a cached extended config extends**
 
-*Ensure cached extended configurations own all inherited dependencies, preventing Snapshot.Clone panics for circular chains and released cache entries.*
+*Fix cached extended-config ownership to prevent snapshot cloning panics when inherited configs lack or lose cache entries, including circular extends.*
 
  * created by **cplieger**
  * (5 weeks ago) **typescript-automation[bot]** added label `For Milestone Bug`, and assigned to **johnfav03**
@@ -80,7 +80,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65835#issuecomment-7606243213) **github-actions[bot]** said "This issue has been marked as "Not a Defect" and has seen no recent activity. It has been automatically closed for house-keeping purposes."
  * (today) **github-actions[bot]** closed the issue
 
-### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Open, `Not a Defect`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Closed, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 RC regression: \`dict\['constructor'\]\` on an interface assumes the type of \`Object\.prototype\.constructor\`**
 
@@ -92,7 +92,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65839#issuecomment-7599399361) **ahejlsberg** said "I'm closing this as "Not a defect" as the current behavior is correct."
  * **ahejlsberg** added label `Not a Defect`
 
-### [Issue microsoft/TypeScript#65852](https://github.com/microsoft/TypeScript/issues/65852) (Open, `Not a Defect`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65852](https://github.com/microsoft/TypeScript/issues/65852) (Closed, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 regression: contravariant type parameter of mutually recursive interfaces no longer checked**
 
@@ -153,7 +153,7 @@
  * [yesterday](https://github.com/microsoft/TypeScript/pull/65873#issuecomment-7551680572) **typescript-automation[bot]** said "The TypeScript team hasn't accepted the linked issue #64827. If you can get it accepted, this PR will have a better chance of being reviewed."
  * [today](https://github.com/microsoft/TypeScript/pull/65873#issuecomment-7612884419) **iamricard** said "@microsoft-github-policy-service agree company="EngFlow Inc.""
 
-### [Issue microsoft/TypeScript#65886](https://github.com/microsoft/TypeScript/issues/65886) (Open, `Duplicate`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65886](https://github.com/microsoft/TypeScript/issues/65886) (Open, `Bug`, `Domain: check: Order Dependence`, **ahejlsberg**)
 
 **7\.1 regression: declaration order of two recursive interfaces hides TS2322 \(6\.0\.3 and 7\.0\.2 hide it by check order\)**
 
@@ -344,7 +344,7 @@
  * [today](https://github.com/microsoft/TypeScript/pull/65910#issuecomment-7602570829) **typescript-automation[bot]** provided the requested performance benchmark results comparing the baseline and PR
  * [today](https://github.com/microsoft/TypeScript/pull/65910#issuecomment-7603797484) **typescript-automation[bot]** reported that testing the top 400 repositories with tsc showed no differences between the baseline and PR, with everything looking good
 
-### [PR microsoft/TypeScript#65911](https://github.com/microsoft/TypeScript/pull/65911) (Open, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
+### [PR microsoft/TypeScript#65911](https://github.com/microsoft/TypeScript/pull/65911) (Closed, `Author: Team`, `For Uncommitted Bug`, **jakebailey**)
 
 **Harden getExePath\.js against other users**
 
@@ -422,7 +422,7 @@
  * created by **YGTao**
  * [later](https://github.com/microsoft/TypeScript/issues/65918#issuecomment-7618883363) **YGTao** provided an updated reproduction showing that editing a source file while the watcher rebuilds can leave later watch rounds using stale compiler options, with the issue reproducible on TypeScript 7.2.0-dev and 7.0.2 but not 5.9.3
 
-### [PR microsoft/TypeScript#65919](https://github.com/microsoft/TypeScript/pull/65919) (Open, `For Backlog Bug`)
+### [PR microsoft/TypeScript#65919](https://github.com/microsoft/TypeScript/pull/65919) (Closed, `For Backlog Bug`)
 
 **Fix false deprecation warnings for intersected overloads**
 

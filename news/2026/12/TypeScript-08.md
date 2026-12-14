@@ -285,7 +285,7 @@
  * created by **wjccst**
  * (today) **RyanCavanaugh** added label `Bug`, and set milestone to `Backlog`
 
-### [Issue microsoft/TypeScript#65852](https://github.com/microsoft/TypeScript/issues/65852) (Open, `Not a Defect`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65852](https://github.com/microsoft/TypeScript/issues/65852) (Closed, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 regression: contravariant type parameter of mutually recursive interfaces no longer checked**
 

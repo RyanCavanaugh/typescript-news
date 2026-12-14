@@ -60,7 +60,7 @@
  * [2 weeks ago](https://github.com/microsoft/TypeScript/pull/65527#issuecomment-6953243859) **RyanCavanaugh** said "@pawangopallavudya-commits read the issue that you are fixing..."
  * [today](https://github.com/microsoft/TypeScript/pull/65527#issuecomment-7505741811) **viiccwen** criticized the quoted message as AI-generated filler
 
-### [PR microsoft/TypeScript#65582](https://github.com/microsoft/TypeScript/pull/65582) (Open, `Author: Team`, `For Uncommitted Bug`, **gabritto**)
+### [PR microsoft/TypeScript#65582](https://github.com/microsoft/TypeScript/pull/65582) (Closed, `Author: Team`, `For Uncommitted Bug`, **gabritto**)
 
 **Content mapper docs**
 
@@ -218,7 +218,7 @@
  * [today](https://github.com/microsoft/TypeScript/issues/65838#issuecomment-7487967942) **nmain** explained that explicit types were necessary for performance because control-flow graphs were built before type inference, preventing inferred never-returning calls from being modeled as unreachable without adding all calls and incurring excessive slowdown
  * **RyanCavanaugh** added label `Design Limitation`
 
-### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Open, `Not a Defect`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65839](https://github.com/microsoft/TypeScript/issues/65839) (Closed, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 RC regression: \`dict\['constructor'\]\` on an interface assumes the type of \`Object\.prototype\.constructor\`**
 
@@ -351,7 +351,7 @@
  * created by **emerardd**
  * (today) **typescript-automation[bot]** added labels `For Backlog Bug`, `For Backlog Bug`
 
-### [Issue microsoft/TypeScript#65852](https://github.com/microsoft/TypeScript/issues/65852) (Open, `Not a Defect`, **ahejlsberg**)
+### [Issue microsoft/TypeScript#65852](https://github.com/microsoft/TypeScript/issues/65852) (Closed, `Not a Defect`, **ahejlsberg**)
 
 **7\.1 regression: contravariant type parameter of mutually recursive interfaces no longer checked**
 
